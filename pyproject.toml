@@ -1,0 +1,13 @@
+[project]
+name = "agenttrace-evals"
+version = "0.1.0"
+description = "Trace and evaluate any AI agent. LLM-agnostic. Zero dependencies."
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+openai = ["openai"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"

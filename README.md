@@ -7,7 +7,7 @@ Wrap your agent, capture every tool call, log, and error into a local SQLite dat
 ## Install
 
 ```bash
-git clone https://github.com/your-username/agenttrace-evals.git
+git clone https://github.com/khatts/agenttrace-evals.git
 cd agenttrace-evals
 ```
 
